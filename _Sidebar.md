@@ -3,10 +3,10 @@
 + [Home](https://github.com/ShaastraWebops/sampark-2018/wiki)
 + [Client][def]
     + [App][def]
-        + [Account][def]
-            + [Login][def]
-            + [Signup][def]
-            + [Settings][def]
+        + [Account][acc]
+            + [Login][acc]
+            + [Signup][acc]
+            + [Settings][acc]
         + [Admin][def]
         + [EditEvent][def]
         + [Edition][def]
@@ -15,22 +15,27 @@
         + [Register][def]
         + [Main][def]
     + [Components][def]
-        + [Auth][def]
-        + [Header][def]
-        + [Footer][def]
-        + [Navbar][def]
-        + [OauthButtons][def]
+        + [Auth][comp]
+        + [Header][comp]
+        + [Footer][comp]
+        + [Navbar][comp]
+        + [OauthButtons][comp]
 + [Server][def]
         + [Api][def]
-            + [Edition][def]
-            + [Edition][def]
-            + [Edition][def]
-            + [Edition][def]        + [Auth][def]
+            + [User][def]
+            + [Sampark][def]
+            + [Event][def]
+            + [Certificate][def]
+            + [Thing][def]
+        + [Auth][def]
         + [Components][def]
-            + [Errors][def]
+            + [Errors][scomp]
 
 
 
 
 
 [def]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[comp]:
+[scomp]:
+[acc]:
