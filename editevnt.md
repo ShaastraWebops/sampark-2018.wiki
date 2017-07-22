@@ -1,4 +1,5 @@
 # EditEvent
 
 > Editing Events info Page
-> Auth:core role
+
+> __Auth__ :core role
