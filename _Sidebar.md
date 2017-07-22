@@ -7,13 +7,13 @@
             + [Login][acc]
             + [Signup][acc]
             + [Settings][acc]
-        + [Main][def]
-        + [Admin][def]
-        + [EditEvent][def]
-        + [Edition][def]
-        + [EditSampark][def]
-        + [Events][def]
-        + [Register][def]
+        + [Main](https://github.com/ShaastraWebops/sampark-2018/wiki/main)
+        + [Admin](https://github.com/ShaastraWebops/sampark-2018/wiki/admin)
+        + [EditEvent](https://github.com/ShaastraWebops/sampark-2018/wiki/editevnt)
+        + [Edition](https://github.com/ShaastraWebops/sampark-2018/wiki/edition)
+        + [EditSampark](https://github.com/ShaastraWebops/sampark-2018/wiki/editsmprk)
+        + [Events](https://github.com/ShaastraWebops/sampark-2018/wiki/events)
+        + [Register](https://github.com/ShaastraWebops/sampark-2018/wiki/regis)
     + [Components][comp]
         + [Auth][comp]
         + [Header][comp]
