@@ -4,7 +4,7 @@
 + kulan  
 + navo  
 + rohan  
-+ raja.
++ raja
 
 >## Version:  
 1. Node : 6.10.3  
