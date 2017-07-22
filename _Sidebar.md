@@ -1,7 +1,7 @@
 ## __Sampark-2K18__
 
 + [Home](https://github.com/ShaastraWebops/sampark-2018/wiki)
-+ [Client][def]
++ [Client](https://github.com/ShaastraWebops/sampark-2018/wiki/client)
     + [App][def]
         + [Account][acc]
             + [Login][acc]
