@@ -5,4 +5,4 @@
 
 
 
-[def]:www.shaastra.org
+[def]:http://www.shaastra.org
