@@ -14,54 +14,48 @@
         + [EditSampark][def]
         + [Events][def]
         + [Register][def]
-    + [Components][def]
+    + [Components][comp]
         + [Auth][comp]
         + [Header][comp]
         + [Footer][comp]
         + [Navbar][comp]
         + [OauthButtons][comp]
-+ [Server][def]
++ [Server](https://github.com/ShaastraWebops/sampark-2018/wiki/server)
     + [Api][api]
         + [User][user]
             + [Model][user]
-            + [Index][user]
             + [Controller][user]
         + [Sampark][smprk]
             + [Model][smprk]
-            + [Index][smprk]
             + [Controller][smprk]
         + [Event][evnt]
             + [Model][evnt]
-            + [Index][evnt]
             + [Controller][evnt]
         + [Thing][api]
             + [Model][api]
-            + [Index][api]
             + [Controller][api]
         + [Certificate][cert]
             + [Model][cert]
-            + [Index][cert]
             + [Controller][cert]
     + [Auth][auth]
         + [Google][auth]
         + [Facebook][auth]
         + [Local][auth]
-    + [Config][def]
+    + [Config](https://github.com/ShaastraWebops/sampark-2018/wiki/config)
 
 
 
 
 
 
-[def]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[client]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[server]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[comp]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[scomp]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[acc]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[api]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[user]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[evnt]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[smprk]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[cert]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[auth]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[def]:https://github.com/ShaastraWebops/sampark-2018/wiki/
+[client]:https://github.com/ShaastraWebops/sampark-2018/wiki/client
+[server]:https://github.com/ShaastraWebops/sampark-2018/wiki/server
+[comp]:https://github.com/ShaastraWebops/sampark-2018/wiki/comp
+[acc]:https://github.com/ShaastraWebops/sampark-2018/wiki/acc
+[api]:https://github.com/ShaastraWebops/sampark-2018/wiki/api
+[user]:https://github.com/ShaastraWebops/sampark-2018/wiki/user
+[evnt]:https://github.com/ShaastraWebops/sampark-2018/wiki/evnt
+[smprk]:https://github.com/ShaastraWebops/sampark-2018/wiki/smprk
+[cert]:https://github.com/ShaastraWebops/sampark-2018/wiki/cert
+[auth]:https://github.com/ShaastraWebops/sampark-2018/wiki/auth
