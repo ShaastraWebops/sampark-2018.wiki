@@ -20,22 +20,32 @@
         + [Footer][comp]
         + [Navbar][comp]
         + [OauthButtons][comp]
-+ [Server][def]  
-        + [Api][def]
-            + [User][def]  
-            + [Sampark][def]  
-            + [Event][def]  
-            + [Certificate][def]  
-            + [Thing][def]  
-        + [Auth][def]
-        + [Components][def]
-            + [Errors][scomp]
++ [Server][def]
+    + [Api][def]
+        + [User][api]
+            + [Model][api]
+            + [][api]
+            + [Settings][api]
+        + [Admin][api]
+        + [Event][api]
+        + [Thing][api]
+        + [Certificate][api]
+    + [Auth][auth]
+        + [Google][auth]
+        + [Facebook][auth]
+        + [Local][auth]
+    + [Config][def]
+
 
 
 
 
 
 [def]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[client]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[server]:https://github.com/ShaastraWebops/sampark-2018/wiki
 [comp]:https://github.com/ShaastraWebops/sampark-2018/wiki
 [scomp]:https://github.com/ShaastraWebops/sampark-2018/wiki
 [acc]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[api]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[auth]:https://github.com/ShaastraWebops/sampark-2018/wiki
