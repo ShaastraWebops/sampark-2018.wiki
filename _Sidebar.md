@@ -2,7 +2,7 @@
 
 + [Home](https://github.com/ShaastraWebops/sampark-2018/wiki)
 + [Client](https://github.com/ShaastraWebops/sampark-2018/wiki/client)
-    + [App][def]
+    + [App](https://github.com/ShaastraWebops/sampark-2018/wiki/app)
         + [Account][acc]
             + [Login][acc]
             + [Signup][acc]
