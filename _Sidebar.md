@@ -36,6 +36,6 @@
 
 
 [def]:https://github.com/ShaastraWebops/sampark-2018/wiki
-[comp]:
-[scomp]:
-[acc]:
+[comp]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[scomp]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[acc]:https://github.com/ShaastraWebops/sampark-2018/wiki
