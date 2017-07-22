@@ -60,4 +60,8 @@
 [scomp]:https://github.com/ShaastraWebops/sampark-2018/wiki
 [acc]:https://github.com/ShaastraWebops/sampark-2018/wiki
 [api]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[user]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[evnt]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[smprk]:https://github.com/ShaastraWebops/sampark-2018/wiki
+[cert]:https://github.com/ShaastraWebops/sampark-2018/wiki
 [auth]:https://github.com/ShaastraWebops/sampark-2018/wiki
