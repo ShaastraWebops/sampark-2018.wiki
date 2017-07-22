@@ -6,7 +6,7 @@
 + Regular Endpoints like create , destroy, Update, Get etc
 + Create Event also adds a folder to store .pdf and updates Sampark Array.
 + Myregis to view all my registrations in different Events
-+ RegisUser to register the authenticated(ref as auth) user to register himself in an 
++ RegisUser to register the authenticated(ref as auth) user  in an 
 event  
 + Deregister to remove user from the registrations list of an event
 + Putattendance to help admin put 'present' to the participants
