@@ -1,10 +1,10 @@
 # Sampark App 2018
 
 >## Contributors :
-+ kulan  
-+ navo  
-+ rohan  
-+ raja
++ [kulan](https://github.com/gokulan97)  
++ [navo](https://github.com/navs0806)
++ [rohan](https://github.com/ronitron007)  
++ [raja](https://github.com/kaarthik-raja)
 
 >## Version:  
 1. Node : 6.10.3  
