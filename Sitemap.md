@@ -5,7 +5,7 @@
 /editions/:id1/:id2 displays the details of event id2 happening at sampark id1 + registration
 
 /editsampark - add/edit/remove sampark
-/editsampark/:id - add/remove events to/from a sampark.
+/editsampark/:id - add/remove events to or from a sampark.
 /editevent/:id - edit a particular event
 
 /profile - events registered
