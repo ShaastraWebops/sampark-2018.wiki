@@ -14,6 +14,8 @@
 
 /profile - events registered
 
+/feedback - display status of feedback of events registered
+
 /feedback/:id - (id is of a particular event/wshop) - collects feedback and after submission, gives
 certificate.
 
